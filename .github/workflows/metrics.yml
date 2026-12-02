@@ -32,22 +32,6 @@ jobs:
           config_timezone: Asia/Kolkata
           output_condition: data-changed
 
-      - name: leetcode
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/leetcode.svg
-          token: NOT_NEEDED
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: ""
-          plugin_leetcode: yes
-          plugin_leetcode_user: Tharun-Varshan-S
-          plugin_leetcode_sections: solved, skills
-          plugin_leetcode_limit_skills: 4
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
       - name: repositories
         uses: lowlighter/metrics@latest
         with:
@@ -105,5 +89,39 @@ jobs:
           plugin_languages_skipped: >-
             Tharun-Varshan-S/RAG-SYSTEM-MULTI-INGESTION,
             Tharun-Varshan-S/DATASCIENCE_CLAUDE
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: notable
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/notable.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: ""
+          plugin_notable: yes
+          plugin_notable_from: all
+          plugin_notable_self: no
+          plugin_notable_repositories: yes
+          plugin_notable_types: commit, pull_request
+          plugin_notable_indepth: yes
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: leetcode
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/leetcode.svg
+          token: NOT_NEEDED
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: ""
+          plugin_leetcode: yes
+          plugin_leetcode_user: Tharun-Varshan-S
+          plugin_leetcode_sections: solved, skills
+          plugin_leetcode_limit_skills: 4
           config_timezone: Asia/Kolkata
           output_condition: data-changed

@@ -6,8 +6,8 @@
 <a href="https://github.com/Tharun-Varshan-S">
   <img align="top" width="50%" src="./metrics/header.svg" />
 </a>
-<a href="https://leetcode.com/u/Tharun-Varshan-S/">
-  <img align="top" width="49%" src="./metrics/leetcode.svg" />
+<a href="https://github.com/Tharun-Varshan-S">
+  <img align="top" width="49%" src="./metrics/characters.svg" />
 </a>
 
 <br/>
@@ -26,4 +26,13 @@
 </a>
 <a href="https://github.com/Tharun-Varshan-S">
   <img align="top" width="49%" src="./metrics/issue_pr_lang.svg" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Tharun-Varshan-S">
+  <img align="top" width="50%" src="./metrics/notable.svg" />
+</a>
+<a href="https://leetcode.com/u/Tharun-Varshan-S/">
+  <img align="top" width="49%" src="./metrics/leetcode.svg" />
 </a>
