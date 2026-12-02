@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="238" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="178" class="">
     <defs>
         <style/>
     </defs>
@@ -67,10 +67,6 @@
                         <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x153</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x124</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x123</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Depth-First Search <span class="count">x68</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x65</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Database <span class="count">x63</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Two Pointers <span class="count">x62</span></div>
                     </div>
                 </section>
             </section>

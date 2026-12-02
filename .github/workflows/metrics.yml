@@ -20,100 +20,19 @@ jobs:
       contents: write
 
     steps:
-      - name: Overview & Repositories
+      - name: header
         uses: lowlighter/metrics@latest
         with:
-          filename: metrics/overview.svg
+          filename: metrics/header.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Tharun-Varshan-S
           template: classic
-          base: header, repositories
-          base_hireable: yes
+          base: header
           config_timezone: Asia/Kolkata
           output_condition: data-changed
 
-      - name: Activity, Community & Follow-up
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/activity.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: activity, community
-          plugin_followup: yes
-          plugin_followup_sections: repositories, user
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
-      - name: Isometric Commit Calendar
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/isocalendar.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: ""
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
-      - name: Languages Activity
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: ""
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 1%
-          plugin_languages_other: yes
-          plugin_languages_details: percentage
-          plugin_languages_skipped: >-
-            Tharun-Varshan-S/RAG-SYSTEM-MULTI-INGESTION,
-            Tharun-Varshan-S/DATASCIENCE_CLAUDE
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
-      - name: Multi-Year Commit Calendar
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/calendar.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: ""
-          plugin_calendar: yes
-          plugin_calendar_limit: 2
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
-      - name: Notable Contributions
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/notable.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Tharun-Varshan-S
-          template: classic
-          base: ""
-          plugin_notable: yes
-          plugin_notable_from: all
-          plugin_notable_self: no
-          plugin_notable_repositories: yes
-          plugin_notable_types: commit, pull_request
-          plugin_notable_indepth: yes
-          config_timezone: Asia/Kolkata
-          output_condition: data-changed
-
-      - name: LeetCode Stats
+      - name: leetcode
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/leetcode.svg
@@ -125,6 +44,66 @@ jobs:
           plugin_leetcode: yes
           plugin_leetcode_user: Tharun-Varshan-S
           plugin_leetcode_sections: solved, skills
-          plugin_leetcode_limit_skills: 8
+          plugin_leetcode_limit_skills: 4
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: repositories
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/repositories.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: repositories
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: acti_comm
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/acti_comm.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: activity, community
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: iso_calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/iso_calendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_timezone: Asia/Kolkata
+          output_condition: data-changed
+
+      - name: issue_pr_lang
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/issue_pr_lang.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: Tharun-Varshan-S
+          template: classic
+          base: ""
+          plugin_followup: yes
+          plugin_followup_sections: user
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 1%
+          plugin_languages_other: yes
+          plugin_languages_details: percentage
+          plugin_languages_skipped: >-
+            Tharun-Varshan-S/RAG-SYSTEM-MULTI-INGESTION,
+            Tharun-Varshan-S/DATASCIENCE_CLAUDE
           config_timezone: Asia/Kolkata
           output_condition: data-changed
